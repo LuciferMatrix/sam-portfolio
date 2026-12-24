@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAM</title>
+  <meta name="description" content="Welcome to my corner of the internet. Walk through the gates and say hi.">
+  <!-- The card Discord and other apps show when the link is shared. The address of the picture has to be complete. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SAM">
+  <meta property="og:url" content="https://www.ryreon.lol/">
+  <meta property="og:title" content="SAM">
+  <meta property="og:description" content="Welcome to my corner of the internet. Walk through the gates and say hi.">
+  <meta property="og:image" content="https://www.ryreon.lol/banner.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="I'm SAM, in steel letters beside a silver-haired character in dark water under a full moon">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#8f74ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0914'/%3E%3Cpath d='M3 6q13 5 26 0v5H3zM7 11h4v17H7zM21 11h4v17h-4zM5 15h22v3H5z' fill='%23f1f2f7'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-boVpBtOP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BFDmgBpe.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <a class="skip" href="#intro">Skip to content</a>
+  <main>
+    <section class="hero" id="top">
+      <div class="stage">
+        <h1 class="sr" data-name></h1>
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="caption"><p id="tagline"></p><p class="hint">Scroll to walk through</p></div>
+      </div>
+    </section>
+
+    <section class="intro sr" id="intro">
+      <div id="intro-lines"></div>
+      <div class="figure intro-figure" data-figure="intro" data-light></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="figure about-pic" data-figure="about" data-light></div>
+      <p class="lead" id="lead"></p>
+    </section>
+
+    <section class="discord" id="discord" aria-label="Discord profile">
+      <div class="dc-stage">
+        <p class="dc-word" id="dc-word" aria-hidden="true"></p>
+        <div class="dc-wrap">
+          <div class="figure dc-figure" data-figure="discord" data-light></div>
+          <div class="dc-view" data-tilt data-light><div class="tilt dc-card">
+            <div class="piece dc-base"></div>
+            <div class="piece dc-banner" id="dc-banner"></div>
+            <div class="piece dc-face"><div id="dc-avatar"></div><i class="badge"></i></div>
+            <div class="piece dc-id"><h2 id="dc-name"></h2><p id="dc-handle"></p><ul id="dc-badges" aria-label="Discord badges"></ul></div>
+            <div class="piece dc-about"><p id="dc-state"></p><p id="dc-custom"></p></div>
+            <ul class="piece" id="dc-acts"></ul>
+          </div></div>
+          <div class="dc-foot"><p id="dc-note" role="status"></p><a id="dc-link" target="_blank" rel="noopener" hidden>Open profile</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools" id="play">
+      <div class="strips" aria-hidden="true" id="strips"></div>
+      <h2>Give it a spin</h2>
+      <ul class="cubes" id="cubes"></ul>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="stack" id="stack" data-tilt></h2>
+      <div class="figure contact-figure" data-figure="contact" data-light></div>
+      <ul id="links"></ul>
+    </section>
+  </main>
+</body>
+</html>

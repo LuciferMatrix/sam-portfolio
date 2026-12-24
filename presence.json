@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "data": {
+    "discord_status": "offline",
+    "presence_available": false,
+    "discord_user": {
+      "id": "1370961679206318094",
+      "username": "brapantychor",
+      "global_name": "SamXRizz ✞",
+      "avatar": "e0ec3bb72b21def6efef897a65647bfd",
+      "discriminator": "0",
+      "public_flags": 0,
+      "avatar_decoration_data": {
+        "asset": "a_82e4df4028396ad5ccaaafb397fa6248",
+        "sku_id": "1207048656289534022",
+        "expires_at": null
+      },
+      "clan": {
+        "identity_guild_id": "1060524394499280897",
+        "identity_enabled": true,
+        "tag": "DADY",
+        "badge": "133213d8c1bff7e9e9b6c4a0f13076f5"
+      },
+      "primary_guild": {
+        "identity_guild_id": "1060524394499280897",
+        "identity_enabled": true,
+        "tag": "DADY",
+        "badge": "133213d8c1bff7e9e9b6c4a0f13076f5"
+      }
+    },
+    "activities": [],
+    "spotify": null
+  }
+}
